@@ -75,11 +75,17 @@ const student = {
  
   getAverage: function() {
     // TODO: Return average of this.grades
-  },
+    let total = 0;
+    for (let grade of this.grades) {
+        total += grade;
+  } 
+    return total / this.grades.length;
+},
  
   isHonorRoll: function() {
     // TODO: Return true if average > 85
-  }
+    return this.getAverage() > 85;
+  }     
 };
 
 
